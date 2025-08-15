@@ -35,7 +35,7 @@ function MessageBoard() {
       </div>
       <div class="board">
         {messages.map((message,index)=>
-        <div className="message">
+        <div className="message" key={index}>
         <h1>{message}</h1>
         <button onClick={()=>handleDelete(index)} className="delete-button">x</button>
       </div>
